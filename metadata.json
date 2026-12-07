@@ -1,0 +1,6 @@
+{
+  "name": "BloodConnect — SPMF & StarUML System Workbench",
+  "description": "Emergency Blood Donor & Blood Bank Coordination System prototype and complete 5-module Software Project Management and Finance (SPMF) & StarUML documentation suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
